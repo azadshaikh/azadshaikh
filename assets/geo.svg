@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<title>geo</title>
+<rect x="0" y="0" width="64" height="64" rx="15" fill="#141d3a"/>
+<g stroke="#ffb579" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.8"><circle cx="32" cy="32" r="21"/><path d="M11 32h42M15 20q17 7 34 0M15 44q17-7 34 0M32 11c-14 11-14 31 0 42 14-11 14-31 0-42Z"/></g></svg>
