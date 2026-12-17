@@ -17,21 +17,21 @@ A lot of my work starts after launch. I make queue jobs safe to retry, plan roll
 <table>
 <tr>
 <td width="50%" valign="top">
+  <img src="./assets/strapcn-logo.svg" width="26" align="middle" alt="" /> &nbsp; <strong><a href="https://github.com/strapcn/ui">strapcn</a></strong>
+  <p>Copy Bootstrap components into a PHP or HTML page without adding a build step.</p>
+  <sub>Bootstrap · JavaScript &nbsp; / &nbsp; <a href="https://strapcn.com/">Browse components ↗</a></sub>
+</td>
+<td width="50%" valign="top">
   <img src="./assets/forge.svg" width="26" align="middle" alt="" /> &nbsp; <strong><a href="https://github.com/azadshaikh/electron-forge-shadcn-starter">Electron Forge Shadcn Starter</a></strong>
   <p>Start a desktop app with native menus, customizable shortcuts and settings that sync across windows.</p>
   <sub>Electron · React · shadcn/ui &nbsp; / &nbsp; <a href="https://github.com/azadshaikh/electron-forge-shadcn-starter#run-locally">Quick start ↗</a></sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
   <img src="./assets/loadowl.svg" width="26" align="middle" alt="" /> &nbsp; <strong><a href="https://github.com/loadowl/LoadOwl">LoadOwl</a></strong>
   <p>Track CPU, GPU and RAM usage on your Windows 11 taskbar. Click to see the last minute of activity.</p>
   <sub>Rust · Win32 &nbsp; / &nbsp; <a href="https://github.com/loadowl/LoadOwl/releases">Releases ↗</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <img src="./assets/strapcn.svg" width="26" align="middle" alt="" /> &nbsp; <strong><a href="https://github.com/strapcn/ui">strapcn</a></strong>
-  <p>Copy Bootstrap components into a PHP or HTML page without adding a build step.</p>
-  <sub>Bootstrap · JavaScript &nbsp; / &nbsp; <a href="https://strapcn.com/">Browse components ↗</a></sub>
 </td>
 <td width="50%" valign="top">
   <img src="./assets/texpio.svg" width="26" align="middle" alt="" /> &nbsp; <strong>Texpio</strong>
