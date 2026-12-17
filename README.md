@@ -12,9 +12,21 @@ I build **SaaS products** with Laravel and React at [Astero Digital](https://git
 
 A lot of my work starts after launch. I make queue jobs safe to retry, plan rollbacks before deploying and build approval steps into AI workflows.
 
-## Projects
+## Featured projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+  <img src="./assets/forge.svg" width="26" align="middle" alt="" /> &nbsp; <strong><a href="https://github.com/azadshaikh/electron-forge-shadcn-starter">Electron Forge Shadcn Starter</a></strong>
+  <p>Start a desktop app with native menus, customizable shortcuts and settings that sync across windows.</p>
+  <sub>Electron · React · shadcn/ui &nbsp; / &nbsp; <a href="https://github.com/azadshaikh/electron-forge-shadcn-starter#run-locally">Quick start ↗</a></sub>
+</td>
+<td width="50%" valign="top">
+  <img src="./assets/loadowl.svg" width="26" align="middle" alt="" /> &nbsp; <strong><a href="https://github.com/loadowl/LoadOwl">LoadOwl</a></strong>
+  <p>Track CPU, GPU and RAM usage on your Windows 11 taskbar. Click to see the last minute of activity.</p>
+  <sub>Rust · Win32 &nbsp; / &nbsp; <a href="https://github.com/loadowl/LoadOwl/releases">Releases ↗</a></sub>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
   <img src="./assets/strapcn.svg" width="26" align="middle" alt="" /> &nbsp; <strong><a href="https://github.com/strapcn/ui">strapcn</a></strong>
@@ -22,19 +34,7 @@ A lot of my work starts after launch. I make queue jobs safe to retry, plan roll
   <sub>Bootstrap · JavaScript &nbsp; / &nbsp; <a href="https://strapcn.com/">Browse components ↗</a></sub>
 </td>
 <td width="50%" valign="top">
-  <img src="./assets/geo.svg" width="26" align="middle" alt="" /> &nbsp; <strong><a href="https://github.com/asterodigital/geo-data-api">Geo-Data API</a></strong>
-  <p>Serve country, state and city data as static JSON from a CDN. No database required.</p>
-  <sub>Node.js · JSON · Docker</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <img src="./assets/admin.svg" width="26" align="middle" alt="" /> &nbsp; <strong><a href="https://github.com/asterodigital/bootstrap-admin-template">Astero Admin</a></strong>
-  <p>A dashboard starter with working examples of data tables, charts, forms and navigation.</p>
-  <sub>Astro · Bootstrap &nbsp; / &nbsp; <a href="https://astero-admin.asterodigital.com/pages/dashboard">Live demo ↗</a></sub>
-</td>
-<td width="50%" valign="top">
-  <img src="./assets/texpio.svg" width="26" align="middle" alt="" /> &nbsp; <strong><a href="https://github.com/texpio/texpio">Texpio</a></strong>
+  <img src="./assets/texpio.svg" width="26" align="middle" alt="" /> &nbsp; <strong>Texpio</strong>
   <p>An offline text expander I’m building for Windows, with a searchable snippet library.</p>
   <sub>Rust · Tauri · React</sub>
 </td>
@@ -42,6 +42,17 @@ A lot of my work starts after launch. I make queue jobs safe to retry, plan roll
 </table>
 
 ## My stack
+
+### Desktop & mobile
+
+I use **Electron** and **Tauri** for desktop apps. For mobile apps, I use **React Native** with **Expo**.
+
+<p align="center">
+  <img src="./assets/desktop.svg" width="244" alt="Desktop apps with Electron and Tauri" />
+  <img src="./assets/mobile.svg" width="244" alt="Mobile apps with React Native and Expo" />
+</p>
+
+### Web & infrastructure
 
 <p align="center">
   <img src="./assets/backend.svg" width="244" alt="PHP, Laravel, Go and Rust" />
